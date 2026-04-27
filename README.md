@@ -1,6 +1,6 @@
 # Andrew Gardner Portfolio
 
-[Live Site on Vercel](https://andrew-gardner-portfolio.vercel.app)
+[Live Site on Vercel](https://andrewg.vercel.app)
 
 ## Overview
 
